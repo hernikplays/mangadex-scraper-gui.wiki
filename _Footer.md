@@ -1,0 +1,1 @@
+**Report issues/request features [here](https://github.com/hernikplays/mangadex-scraper-gui/issues)**
